@@ -1,5 +1,7 @@
 # TRACE — AI Codebase Detective
 
+its a database and codebase detection platform providing easy workflow and enhanced understanding over data
+
 TRACE is a developer tool for understanding software repositories. You give it a local project and
 ask questions such as *"Where is authentication handled?"* or *"How does the login request reach the
 database?"*
