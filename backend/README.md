@@ -2,8 +2,8 @@
 
 FastAPI service and CLI for TRACE's read-only repository analysis, knowledge graph, deterministic
 query engine, AI reasoning layer and codebase chat. The Phase 7 workspace (`../frontend`) is a
-client of this API. See the [project README](../README.md) for setup,
-the response format, the graph, the query engine, AI reasoning, chat, supported languages, the
+client of this API. See the [project README](../README.md) for setup and the
+[technical reference](../docs/technical-reference.md) for the response format, the graph, the query engine, AI reasoning, chat, supported languages, the
 security model and limitations. This document is the developer reference.
 
 ## Quick reference
@@ -49,7 +49,7 @@ PowerShell example: `$env:TRACE_ALLOWED_ROOTS = "C:\Projects"; uvicorn app.main:
 Phase 5 adds the `TRACE_AI_*` variables (`AISettings` in `app/core/config.py`): provider, model, API
 key (a `SecretStr`, never printed, logged or returned), temperature, output tokens, timeout, retries,
 effort, refusal fallback, structured output, and the context and reasoning limits. They are listed in
-the project README (section 9) and in `.env.example`. Unset `TRACE_AI_PROVIDER` means no AI.
+the [technical reference](../docs/technical-reference.md) (section 9) and in `.env.example`. Unset `TRACE_AI_PROVIDER` means no AI.
 
 Phase 6 adds `TRACE_CHAT_*` (`ChatSettings`): `MAX_MESSAGES` (context messages, 10),
 `MAX_MESSAGE_LENGTH` (2,000), `MAX_CONTEXT_CHARACTERS` (6,000; alias `MAX_CONTEXT_SIZE`),

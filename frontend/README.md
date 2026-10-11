@@ -5,7 +5,7 @@ The web client of the TRACE backend, implementing the Claude Design interface in
 architecture map, symbol and dependency explorers, query console, AI investigation with citations
 and evidence, analysis history and settings. It is a client only: every fact it shows comes from the
 backend API. The full guide (workflow, screens, security, limitations) is section 11 of the
-[project README](../README.md).
+[technical reference](../docs/technical-reference.md); setup is in the [project README](../README.md).
 
 ```bash
 npm install
